@@ -1,0 +1,53 @@
+.hero {
+    @extend .t-c-white;
+
+    @include mq(tablet, max) {
+        padding-top: 100px;
+    }
+
+    &-info {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        @include mq(desktop, max) {
+            flex-direction: column;
+        }
+
+        .description {
+            font: 400 14px / 1.4 $f-text;
+            color: $clr-grey-600;
+        }
+    }
+
+    .calender {
+        display: grid;
+        grid-template-columns: auto auto;
+        padding: 6px 8px;
+        border-radius: 10px;
+        background-color: $clr-white;
+        width: fit-content;
+        align-items: center;
+        column-gap: 8px;
+        background-color: $clr-white;
+        @extend .t-bc-blur;
+
+        &-image {
+            padding: 8px;
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            background-color: $clr-background;
+            grid-area: 1 / 1 / span 2 / span 1;
+        }
+
+        &-title {
+            font: 400 10px / 1.45 $f-text;
+            color: $clr-second;
+        }
+
+        &-date {
+            font: 600 14px /20px $f-text;
+        }
+    }
+}

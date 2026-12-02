@@ -1,0 +1,78 @@
+.sheets {
+    &-main {
+        display: grid;
+        grid-template-columns: 50% 50%;
+        border-radius: 10px;
+        // gap: 12px;
+
+        @include mq(desktop, max) {
+            grid-template-columns: 100%;
+        }
+    }
+
+    .sheet {
+        padding-bottom: 24px;
+
+        background-color: $clr-white;
+        @extend .t-bc-blur;
+        margin: 6px;
+
+        &-detail {
+            font: 400 14px / 1.5 $f-text;
+            color: $clr-grey-600;
+            padding: 16px;
+        }
+    }
+
+    // .chart-donut {
+    //     .apexcharts-legend-series[rel="1"] {
+    //         span {
+    //             color: $clr-primary !important;
+    //         }
+
+    //         background-color: $clr-primary-o;
+    //     }
+
+    //     .apexcharts-legend-series[rel="2"] {
+    //         span {
+    //             color: $clr-brown-dark !important;
+    //         }
+
+    //         background-color: $clr-brown-dark-o;
+    //     }
+    // }
+
+    // .chart-pie {
+    //     .apexcharts-legend-series[rel="1"] {
+    //         span {
+    //             color: $clr-primary !important;
+    //         }
+
+    //         background-color: $clr-primary-o;
+    //     }
+
+    //     .apexcharts-legend-series[rel="2"] {
+    //         span {
+    //             color: $clr-brown-dark !important;
+    //         }
+
+    //         background-color: $clr-brown-dark-o;
+    //     }
+
+    //     .apexcharts-legend-series[rel="3"] {
+    //         span {
+    //             color: $clr-brown-light !important;
+    //         }
+
+    //         background-color: $clr-brown-light-o;
+    //     }
+
+    //     .apexcharts-legend-series[rel="4"] {
+    //         span {
+    //             color: $clr-blue !important;
+    //         }
+
+    //         background-color: $clr-blue-o;
+    //     }
+    // }
+}

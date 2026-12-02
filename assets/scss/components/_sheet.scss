@@ -1,0 +1,21 @@
+.main-info {
+    display: flex;
+    padding: 16px;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $clr-grey;
+    @extend .t-c-white;
+
+    &__select {
+        border: 1px solid $clr-border;
+        padding: 8px 12px;
+        border-radius: 8px;
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        background-color: $clr-white;
+        @extend .t-bc-blur;
+        @extend .t-c-white;
+
+    }
+}

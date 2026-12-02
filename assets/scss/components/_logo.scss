@@ -1,0 +1,23 @@
+.logo {
+    display: block;
+    padding-block: 16px;
+    padding-inline: 10px;
+    // transition: padding-inline 0.3s 0.1s;
+    // transition: ;
+
+    .aside.mouse-on & {
+        padding-inline: 52px;
+    }
+
+    width: 100%;
+
+    &__img {
+        @extend .d-b;
+        height: 32px;
+    }
+
+    &__g {
+        @extend .d-b-n;
+        height: 32px;
+    }
+}

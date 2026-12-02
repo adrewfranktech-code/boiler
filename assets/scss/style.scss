@@ -1,0 +1,31 @@
+@charset 'UTF-8';
+
+// 1. Configuration and helpers
+@import "abstracts/variables", "abstracts/functions", "abstracts/mixins";
+
+// 2. Vendors
+@import "vendor/normalize", "vendor/slick";
+
+// 3. Base stuff
+@import "base/base", "base/fonts", "base/typography", "base/helpers",
+"base/animation";
+
+// 4. Layout-related sections
+@import "layout/aside",
+"layout/footer",
+"layout/header",
+"layout/overview",
+"layout/sheets",
+"layout/status",
+"layout/hero";
+// 5. Components
+@import 'components/menu',
+"components/sheet",
+"components/legend",
+"components/detail",
+"components/paper",
+'components/logo';
+@import 'theme/dark';
+//         'components/tab';
+@import "./vendor/slick-theme.scss", "./vendor/slickk.scss";
+// @import "components/paper.scss";

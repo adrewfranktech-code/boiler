@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/css/style.min.css" />
+    <link
+      href="https://fonts.cdnfonts.com/css/sf-pro-display"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Mountains+of+Christmas:wght@400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <title>GlasskA</title>
+    <!-- Import Google Fonts -->
+  </head>
+
+  <body class="">
+    <!-- header -->
+    <header class="header">
+      <button class="menu-open aside-open">
+        <img
+          src="assets/img/menu_open_icon.svg"
+          alt="menu open icon"
+          class="menu-open__icon"
+        />
+      </button>
+
+      <a href="/" class="logo">
+        <img
+          alt="glasska logo image"
+          src="assets/img/GLASSKA.png"
+          class="logo__image"
+        />
+      </a>
+    </header>
+    <!--/header-->
+    <!-- aside bar -->
+    <aside class="aside ">
+      <button class="aside-close">
+        <img
+          src="assets/img/close_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg"
+          alt="aside close icon"
+          class="aside-close__icon"
+        />
+      </button>
+      <a href="/" class="logo">
+        <img alt="glasska logo image" src="assets/img/G.svg" class="logo__g" />
+        <img
+          alt="glasska logo image"
+          src="assets/img/GLASSKA.png"
+          class="logo__img"
+        />
+      </a>
+
+      <!-- menu -->
+      <ul class="menu">
+        <li class="menu-item">
+          <a href="dashboard">
+            <img
+              src="assets/img/dashboard_stroke_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__icon"
+            />
+            <img
+              src="assets/img/dashboard_fill_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__fill"
+            />
+            <span class="menu-item__text">dashboard</span>
+            <span class="menu-item__num">
+              6
+            </span>
+          </a>
+        </li>
+        <li class="menu-item">
+          <a href="dashboard">
+            <img
+              src="assets/img/edit_stroke_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__icon"
+            />
+            <img
+              src="assets/img/edit_fill_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__fill"
+            />
+            <span class="menu-item__text">Order Management</span>
+          </a>
+        </li>
+
+        <li class="menu-item">
+          <a href="dashboard">
+            <img
+              src="assets/img/calender_stroke_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__icon"
+            />
+            <img
+              src="assets/img/calender_fill_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__fill"
+            />
+            <span class="menu-item__text">Schedule</span>
+          </a>
+        </li>
+
+        <li class="menu-item">
+          <a href="dashboard">
+            <img
+              src="assets/img/group3_stroke_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__icon"
+            />
+            <img
+              src="assets/img/group3_fill_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__fill"
+            />
+            <span class="menu-item__text">Customer Management</span>
+          </a>
+        </li>
+
+        <li class="menu-item">
+          <a href="dashboard">
+            <img
+              src="assets/img/group2_stroke_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__icon"
+            />
+            <img
+              src="assets/img/group2_fill_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__fill"
+            />
+            <span class="menu-item__text">Employee</span>
+            <span class="menu-item__num">
+              10
+            </span>
+          </a>
+        </li>
+
+        <li class="menu-item">
+          <a href="dashboard">
+            <img
+              src="assets/img/bell_stroke_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__icon"
+            />
+            <img
+              src="assets/img/bell_fill_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__fill"
+            />
+            <span class="menu-item__text">Notifications</span>
+          </a>
+        </li>
+        <hr />
+      </ul>
+      <!-- /menu -->
+      <div class="aside-inte">
+        <h6 class="inte-title">
+          <span>
+            I
+          </span>
+          <span class="inte-title__none">
+            ntegrations
+          </span>
+        </h6>
+        <!-- repeate the menu -->
+        <ul class="menu">
+          <li class="menu-item">
+            <a href="#">
+              <img
+                src="assets/img/google_icon.svg"
+                alt="dashboard icon"
+                class="menu-item__ico"
+              />
+              <span class="menu-item__text">Google Drive</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="#">
+              <img
+                src="assets/img/p_icon.svg"
+                alt="dashboard icon"
+                class="menu-item__ico"
+              />
+              <span class="menu-item__text">Paypal</span>
+            </a>
+          </li>
+        </ul>
+        <!-- /repeat the menu  -->
+      </div>
+      <!-- repeate the menu -->
+      <ul class="aside-config menu">
+        <li class="menu-item ">
+          <a href="#" class="theme-btn">
+            <img
+              src="assets/img/settings_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__ico"
+            />
+            <span class="menu-item__text">Settings</span>
+          </a>
+        </li>
+        <li class="menu-item">
+          <a href="#">
+            <img
+              src="assets/img/headphone_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__ico"
+            />
+            <span class="menu-item__text">Help Center</span>
+          </a>
+        </li>
+        <li class="menu-item">
+          <a href="#">
+            <img
+              src="assets/img/gift_icon.svg"
+              alt="dashboard icon"
+              class="menu-item__ico"
+            />
+            <span class="menu-item__text">Refer family & friends</span>
+          </a>
+        </li>
+      </ul>
+      <!-- /repeat the menu  -->
+      <!-- account -->
+      <div class="aside-user">
+        <img
+          alt="user avartar"
+          class="aside-user__avatar"
+          src="assets/img/avatars.svg"
+        />
+        <span class="aside-user__username">
+          Admin Manager
+        </span>
+        <span class="aside-user__email">
+          admin1@glasska.com
+        </span>
+      </div>
+      <!-- /account -->
+    </aside>
+    <!-- /aside bar -->
+
+    <main class="main">
+      <!-- welcome title -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-info">
+            <div class="info">
+              <h2 class="title">
+                Welcom Irvan
+              </h2>
+              <p class="description">
+                It’s a sunny day today, ready to make money today? 😊
+              </p>
+            </div>
+            <div class="calender">
+              <img
+                src="assets/img/calender_stroke_icon.svg"
+                alt="calender image"
+                class="calender-image"
+              />
+              <span class="calender-title">
+                Today's Date
+              </span>
+              <span class="calender-date">
+                1st July, 2023
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- /welcome title -->
+
+      <!-- status cards -->
+      <section class="status">
+        <div class="container">
+          <div class="status-paper">
+            <p class="status-paper__title">
+              Average Completion
+            </p>
+            <p class="status-paper__num">
+              6.382%
+            </p>
+            <div class="paper">
+              <div class="paper-per">
+                <img
+                  src="assets/img/elec_line.svg"
+                  alt="status paper image"
+                  class="paper-per__icon"
+                />
+                <span class="paper-per__text">
+                  5%
+                </span>
+              </div>
+              <span class="paper-status">
+                Healthy
+              </span>
+            </div>
+            <img
+              src="assets/img/cup_icon.svg"
+              alt="status cup icon"
+              class="paper-icon"
+            />
+          </div>
+          <div class="status-paper">
+            <p class="status-paper__title">
+              Total Order
+            </p>
+            <p class="status-paper__num">
+              524
+            </p>
+            <div class="paper">
+              <!-- <div class="paper-per">
+                <img
+                  src="assets/img/elec_line.svg"
+                  alt="status paper image"
+                  class="paper-per__icon"
+                />
+                <span class="paper-per__text">
+                  5%
+                </span>
+              </div>
+              <span class="paper-status">
+                Healthy
+              </span> -->
+            </div>
+            <img
+              src="assets/img/total_icon.svg"
+              alt="status cup icon"
+              class="paper-icon"
+            />
+          </div>
+          <div class="status-paper">
+            <p class="status-paper__title">
+              Completed
+            </p>
+            <p class="status-paper__num">
+              524
+            </p>
+            <div class="paper">
+              <div class="paper-per">
+                <img
+                  src="assets/img/elec_line.svg"
+                  alt="status paper image"
+                  class="paper-per__icon"
+                />
+                <span class="paper-per__text">
+                  5%
+                </span>
+              </div>
+              <span class="paper-status">
+                Healthy
+              </span>
+            </div>
+            <img
+              src="assets/img/ok_icon.svg"
+              alt="status cup icon"
+              class="paper-icon"
+            />
+          </div>
+          <div class="status-paper">
+            <p class="status-paper__title">
+              Overdue
+            </p>
+            <p class="status-paper__num">
+              1
+            </p>
+            <div class="paper">
+              <div class="paper-per">
+                <img
+                  src="assets/img/elec_line.svg"
+                  alt="status paper image"
+                  class="paper-per__icon"
+                />
+                <span class="paper-per__text">
+                  5%
+                </span>
+              </div>
+              <span class="paper-status">
+                Healthy
+              </span>
+            </div>
+            <img
+              src="assets/img/close_icon.svg"
+              alt="status cup icon"
+              class="paper-icon"
+            />
+          </div>
+        </div>
+      </section>
+      <!-- /status cards -->
+
+      <!-- first chart -->
+      <section class="overview">
+        <div class="container">
+          <div class="overview-main">
+            <div class="main-info">
+              <h4 class="main-info__fifle">
+                Order Overview
+              </h4>
+              <select class="main-info__select">
+                <option value="all">All time</option>
+                <option value="days">days</option>
+                <option value="weeks">weeks</option>
+                <option value="month">month</option>
+                <option value="years">years</option>
+              </select>
+            </div>
+            <div class="overview-mainChart">
+              <div id="chart"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- /first-chart -->
+
+      <!-- chart cards -->
+      <section class="sheets">
+        <div class="container">
+          <div class="sheets-main">
+            <!-- bar chart -->
+            <div class="sheet">
+              <div class="main-info">
+                <h4 class="main-info__fifle">
+                  Territory Wise Sales
+                </h4>
+                <button class="main-info__select">
+                  <img
+                    src="assets/img/calender_stroke_icon.svg"
+                    alt="calender icon"
+                  />
+                  <span>
+                    March to April
+                  </span>
+                </button>
+              </div>
+              <p class="sheet-detail">
+                Last synced 20 minutes ago
+              </p>
+              <div class="sheet-barChart">
+                <div id="chart-2"></div>
+              </div>
+            </div>
+            <!-- /bar chart -->
+
+            <!-- user info -->
+            <div class="sheet">
+              <div class="main-info">
+                <h4 class="main-info__fifle">
+                  Recent Notifications
+                </h4>
+                <select class="main-info__select">
+                  <option value="all">
+                    All time
+                  </option>
+                  <option value="days">days</option>
+                  <option value="weeks">weeks</option>
+                  <option value="month">month</option>
+                  <option value="years">years</option>
+                </select>
+              </div>
+              <ul class="sheet-details">
+                <li class="sheet-detail">
+                  <img
+                    src="assets/img/man.svg"
+                    alt="avatar"
+                    class="sheet-detail__avatar"
+                  />
+                  <div class="detail-text">
+                    <span class="sheet-detail__name">Json Stathem </span>
+                    <span class="sheet-detail__update">update the order </span>
+                    <span class="sheet-detail__id">PO_FrontStore_#183 </span>
+                    <span class="sheet-detail__time">8 minutes ago</span>
+                    <div class="status">
+                      <div class="status-red">
+                        <div class="status-red__circle"><div></div></div>
+                        <span>Open progress</span>
+                      </div>
+                      <img
+                        src="assets/img/arrow_icon.svg"
+                        alt="arrow icon"
+                        class="status-arrow"
+                      />
+                      <div class="status-green">
+                        <div class="status-green__circle"><div></div></div>
+                        <span>completed</span>
+                      </div>
+                    </div>
+                  </div>
+                  <button class="sheet-detail__btn">
+                    &#x2022;&#x2022;&#x2022;
+                  </button>
+                </li>
+                <li class="sheet-detail">
+                  <img
+                    src="assets/img/bell_grey-icon.svg"
+                    alt="avatar"
+                    class="sheet-detail__avatar no-avatar"
+                  />
+                  <div class="detail-text">
+                    <span class="sheet-detail__name">Json Stathem </span>
+                    <span class="sheet-detail__update">update the order </span>
+                    <span class="sheet-detail__id">PO_FrontStore_#183 </span>
+                    <span class="sheet-detail__time">8 minutes ago</span>
+                    <!-- <div class="status">
+                      <div class="status-red">
+                        <div class="status-red__circle"><div></div></div>
+                        <span>Open progress</span>
+                      </div>
+                      <img
+                        src="assets/img/arrow_icon.svg"
+                        alt="arrow icon"
+                        class="status-arrow"
+                      />
+                      <div class="status-green">
+                        <div class="status-green__circle"><div></div></div>
+                        <span>completed</span>
+                      </div>
+                    </div> -->
+                  </div>
+                  <button class="sheet-detail__btn">
+                    &#x2022;&#x2022;&#x2022;
+                  </button>
+                </li>
+              </ul>
+              <!-- <div class="sheet-barChart"> -->
+              <!-- <div id="chart-2"></div> -->
+              <!-- </div> -->
+            </div>
+            <!-- /user info -->
+
+            <!-- pie chart -->
+            <div class="sheet">
+              <div class="main-info">
+                <h4 class="main-info__fifle">
+                  Territory Wise Opportunity
+                </h4>
+                <select class="main-info__select">
+                  <option value="all">All time</option>
+                  <option value="days">days</option>
+                  <option value="weeks">weeks</option>
+                  <option value="month">month</option>
+                  <option value="years">years</option>
+                </select>
+              </div>
+              <p class="sheet-detail">
+                Last synced 20 minutes ago
+              </p>
+              <div class="chart-pie">
+                <div id="chart-3"></div>
+              </div>
+            </div>
+            <!-- /pie chart -->
+
+            <!-- donut chart -->
+            <div class="sheet">
+              <div class="main-info">
+                <h4 class="main-info__fifle">
+                  Opportunities via Ca...
+                </h4>
+                <select class="main-info__select">
+                  <option value="all">All time</option>
+                  <option value="days">days</option>
+                  <option value="weeks">weeks</option>
+                  <option value="month">month</option>
+                  <option value="years">years</option>
+                </select>
+              </div>
+              <p class="sheet-detail">
+                Last synced 20 minutes ago
+              </p>
+              <div class="chart-donut">
+                <div id="chart-4"></div>
+              </div>
+            </div>
+            <!-- /donut chart -->
+          </div>
+        </div>
+      </section>
+      <!-- /chart cards -->
+    </main>
+
+    <!-- <footer class="footer">
+      this is footer
+    </footer> -->
+
+    <script src="assets/js/vendor/jquery-3.7.0.min.js"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"
+      integrity="sha512-XtmMtDEcNz2j7ekrtHvOVR4iwwaD6o/FUJe6+Zq+HgcCsk3kj4uSQQR8weQ2QVj1o0Pk6PwYLohm206ZzNfubg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="./assets/js/vendor/slick.js"
+      type="text/javascript"
+      charset="utf-8"
+    ></script>
+    <script src="assets/js/libs.min.js"></script>
+    <script src="assets/js/main.min.js"></script>
+
+    <!-- /Scripts -->
+  </body>
+</html>

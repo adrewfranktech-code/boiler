@@ -1,0 +1,33 @@
+.header {
+    display: none;
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+
+    &--sticky {
+        background-color: $clr-background;
+    }
+
+    @include mq(tablet, max) {
+        display: flex;
+    }
+
+    .menu-open {
+        border: 1px solid transparent;
+        background-color: transparent;
+        position: absolute;
+        top: calc(50% - 15px);
+
+        left: 20px;
+
+        &__icon {
+            width: 30px;
+            height: 30px;
+        }
+    }
+
+    .logo {
+        width: fit-content;
+        margin-inline: auto;
+    }
+}

@@ -1,0 +1,68 @@
+.status-paper {
+    padding: 16px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 180px auto;
+    column-gap: 16px;
+    row-gap: 6px;
+    background-color: $clr-white;
+    @extend .t-bc-blur;
+
+    // border: 1px solid $clr-border;
+    width: fit-content;
+
+    // @include mq(desktop, max) {
+    //     margin: auto;
+    // }
+
+    &__title {
+        font: 400 14px / 1.45 $f-text;
+        color: $clr-grey-600;
+    }
+
+    &__num {
+        font: 600 20px / 1.2 $f-text;
+        color: $clr-second;
+    }
+
+    .paper {
+        display: flex;
+        gap: 6px;
+
+        &-per {
+
+            display: flex;
+            gap: 2px;
+            align-items: center;
+            padding-inline: 4px;
+            background-color: $clr-primary-o;
+            border-radius: 100px;
+
+            &__icon {
+                width: 12px;
+                height: 12px;
+            }
+
+            &__text {
+                color: $clr-primary;
+                font: 500 12px / 1.45 $f-text;
+            }
+        }
+
+        &-status {
+            font: 400 12px / 1.45 $f-text;
+            color: $clr-primary;
+        }
+    }
+
+    .paper-icon {
+        border: 1px solid $clr-border;
+        background-color: $clr-background;
+        @extend .t-bc-grey;
+
+        border-radius: 50%;
+        padding: 10px;
+        margin: auto;
+        grid-area: 1 / 2 / span 3 / span 1;
+    }
+}

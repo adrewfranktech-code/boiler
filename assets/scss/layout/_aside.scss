@@ -1,0 +1,155 @@
+// .aside.is-opened .menu {
+//   @include element-show;
+//   // border: 1px solid red;
+// }
+.aside.mouse-on {
+    width: 272px;
+}
+
+main,
+.footer {
+    background-color: $clr-background;
+    margin-left: 52px;
+    transition: all 0.3s ease-in-out;
+
+    @include mq(tablet, max) {
+        margin-left: 0px;
+    }
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-block: 24px;
+    background-color: $clr-background;
+}
+
+.aside.mouse-on+main,
+.aside.mouse-on+footer {
+    @include mq(tablet) {
+        margin-left: 272px;
+    }
+}
+
+.aside {
+    position: fixed;
+    z-index: 10000;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    height: 100vh;
+    width: 52px;
+    background-color: white;
+    float: left;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0px 0px 10px 0px rgb(141, 141, 141);
+
+    @include mq(tablet, max) {
+        width: 0px;
+        float: none;
+        position: fixed;
+        top: 0px;
+        left: 0px;
+    }
+
+    &-close {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        border: 1px solid transparent;
+        background-color: transparent;
+        width: fit-content;
+        height: fit-content;
+        display: none;
+
+        @include mq(tablet, max) {
+            @include when-inside('.aside.mouse-on') {
+                display: block;
+            }
+        }
+    }
+
+
+
+
+
+    &-inte {
+        padding-inline: 0px;
+        transition: all 0.3s;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+
+
+        .inte-title {
+            display: flex;
+            font: 500 14px / 20px $f-text;
+            color: $clr-grey;
+            transition: all 0.3s ease-in-out;
+            // &__none {
+            @extend .opa;
+            // }
+        }
+
+        .menu-item {
+
+            &:hover {
+                background-color: $clr-primary-o;
+            }
+
+            &:hover span {
+                @extend .t-c-white;
+            }
+        }
+
+    }
+
+    &-config {
+        margin-top: auto;
+
+
+    }
+
+    &-user {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        padding: 16px 6px;
+        transition: all 0.3s;
+        column-gap: 12px;
+
+        &__avatar {
+            grid-area: 1 / 1 / span 2 / span 1;
+            width: 40px;
+            height: 40px;
+            min-width: 40px;
+        }
+
+        &__username {
+            @extend .d-b;
+            font: 600 14px / 20px $f-text;
+            white-space: nowrap;
+            @extend .t-c-white;
+
+        }
+
+        &__email {
+            @extend .d-b;
+            font: 400 14px / 20px $f-text;
+            color: $clr-grey;
+            white-space: nowrap;
+        }
+    }
+}
+
+.aside.mouse-on .menu {
+    padding: 0px 12px 13px 12px;
+}
+
+.aside.mouse-on .aside-inte {
+    padding-inline: 8px;
+}
+
+.aside.mouse-on .aside-user {
+    padding-inline: 24px;
+}

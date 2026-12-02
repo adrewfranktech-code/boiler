@@ -1,0 +1,31 @@
+.apexcharts-legend {
+    // padding: 16px;
+    // display: flex;
+    // gap: 12px;
+    // border-bottom: 1px dashed $clr-grey;
+    // justify-content: flex-start !important;
+    // justify-content: center;
+
+    // @include mq(phablet, max) {
+    //     gap: 0px;
+    //     padding-inline: 0px;
+    // }
+
+
+    // .apexcharts-legend-series {
+    //     padding: 4px 12px;
+    //     border-radius: 20px;
+
+    //     span {
+    //         font: 500 14px / 20px $f-text !important;
+    //     }
+    // }
+
+
+}
+
+.chart-legend {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font: 500 14px / 20px $f-text;
+}

@@ -1,0 +1,149 @@
+// -----------------------------------------------------------------------------
+// This file contains all application-wide Sass variables.
+// -----------------------------------------------------------------------------
+
+/// Regular font family
+/// @type List
+$f-f-heading: "SF Pro Display", sans-serif;
+$f-heading: "Heading/H5/Semibold", sans-serif;
+$f-text: "Inter", sans-serif;
+$f-f-text: "Paragraph/Small/Semibold", sans-serif;
+
+/// Copy text color
+/// @type Color
+$clr-primary: rgb(71, 175, 42) !default;
+$clr-primary-o: rgba($clr-primary, 0.16) !default;
+$clr-blue: rgb(40, 197, 238) !default;
+$clr-blue-o: rgba(220, 246, 252, 1) !default;
+$clr-yellow: rgba(172, 155, 109, 1) !default;
+$clr-yellow-o: rgba(208, 192, 148, 0.16) !default;
+$clr-red: rgba(252, 113, 56, 1) !default;
+$clr-red-o: rgba(252, 113, 56, 0.08) !default;
+$clr-grey: rgba(161, 174, 188, 1) !default;
+$clr-grey-600: rgba(71, 83, 103, 1) !default;
+$clr-second: rgba(91, 101, 129, 1) !default;
+$clr-border: rgba(228, 231, 236, 1) !default;
+$clr-background: rgba(245, 247, 249, 1) !default;
+$clr-brown-dark: rgba(105, 93, 72, 1) !default;
+$clr-brown-dark-o: rgba(105, 93, 72, 0.16) !default;
+$clr-brown-light: rgba(208, 192, 148, 1) !default;
+$clr-brown-light-o: rgba(105, 93, 72, 0.16) !default;
+$clr-dark: rgb(34, 34, 34) !default;
+$clr-blur: rgb(15, 15, 15) !default;
+$clr-black: black;
+$clr-white: white;
+
+.dark .t-c-primary {
+  color: $clr-primary;
+}
+
+
+.dark .t-bc-dark {
+  background-color: $clr-dark !important;
+}
+
+.dark .t-bc-blur {
+  background-color: $clr-blur !important;
+}
+
+.dark .t-bc-grey {
+  background-color: $clr-grey !important;
+}
+
+.d-b,
+.d-f {
+  display: none;
+}
+
+.aside.mouse-on .d-b {
+  display: block !important;
+}
+
+.aside.mouse-on .d-f {
+  display: flex;
+}
+
+
+.d-b-n {
+  display: block;
+}
+
+.aside.mouse-on .d-b-n,
+.aside.mouse-on .d-f-n {
+  display: none;
+}
+
+.opa {
+  opacity: 0;
+}
+
+.aside.mouse-on .opa {
+  opacity: 1;
+}
+
+
+.dark .t-c-white {
+  color: white;
+}
+
+/*
+@extend .t-c-primary;
+@extend .t-c-primary-o;
+@extend .t-c-blue;
+@extend .t-c-blue-o;
+@extend .t-c-yellow;
+@extend .t-c-yellow-o;
+@extend .t-c-red;
+@extend .t-c-red-o;
+@extend .t-c-grey;
+@extend .t-c-black;
+@extend .t-c-white;
+
+
+
+@extend .t-bc-primary;
+@extend .t-bc-primary-o;
+@extend .t-bc-blue;
+@extend .t-bc-blue-o;
+@extend .t-bc-yellow;
+@extend .t-bc-yellow-o;
+@extend .t-bc-red;
+@extend .t-bc-red-o;
+@extend .t-bc-grey;
+@extend .t-bc-black;
+@extend .t-bc-white;
+*/
+
+
+/// Main brand color
+/// @type Color
+
+/// Container's maximum width
+/// @type Length
+$max-width: 1168px !default;
+
+/// Breakpoints map
+/// @prop {String} keys - Keys are identifiers mapped to a given length
+/// @prop {Map} values - Values are actual breakpoints expressed in pixels
+$breakpoints: (
+  "phone-xsmall": 320px,
+  "phone-s21": 360px,
+  "phone-small": 375px,
+  "phone": 425px,
+  "phone-wide": 480px,
+  "phablet": 560px,
+  "tablet-small": 640px,
+  "tablet": 768px,
+  "tablet-wide": 992px,
+  "desktop-small": 1024px,
+  "desktop": 1200px,
+  "desktop-wide": 1439px,
+  "desktop-ultra": 1599px,
+  ) !default;
+
+
+/// Relative or absolute URL where all assets are served from
+/// @type String
+/// @example scss - When using a CDN
+///   $base-url: 'http://cdn.example.com/assets/';
+$base-url: '/assets/' !default;

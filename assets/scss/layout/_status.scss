@@ -1,0 +1,17 @@
+.status {
+    .container {
+        display: flex;
+        justify-content: space-between;
+
+        @include mq(desktop, max) {
+            display: grid;
+            width: fit-content;
+            grid-template-columns: auto auto;
+            gap: 12px;
+        }
+
+        @include mq(tablet, max) {
+            grid-template-columns: auto;
+        }
+    }
+}

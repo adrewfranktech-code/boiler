@@ -1,0 +1,102 @@
+.sheet-detail {
+    display: flex;
+    gap: 16px;
+
+    &__avatar {
+        width: 40px;
+        height: 40px;
+    }
+
+    &__avatar.no-avatar {
+        padding: 10px;
+        border-radius: 8px;
+        background-color: $clr-background;
+    }
+
+    .detail-text {
+        display: grid;
+        grid-template-columns: auto;
+        column-gap: 4px;
+    }
+
+    &__name,
+    &__update,
+    &__id {
+        font: 500 16px /24px $f-text;
+    }
+
+    &__update {
+        color: $clr-grey;
+    }
+
+    &__time {
+        font: 500 14px / 20px $f-text;
+        color: $clr-grey;
+        margin-bottom: 12px;
+        grid-column: span 3;
+
+        @include mq(tablet, max) {
+            grid-column: span 1;
+        }
+    }
+
+    .status {
+        grid-column: span 3;
+        display: flex;
+        gap: 16px;
+
+        @include mq(tablet, max) {
+            display: grid;
+            grid-column: span 1;
+            grid-template-columns: 100%;
+        }
+
+        &-red,
+        &-green {
+            display: flex;
+            // align-items: center;
+            gap: 4px;
+            color: $clr-red;
+
+            &__circle {
+                color: $clr-red;
+                padding: 8px;
+                background-color: $clr-red-o;
+                max-height: fit-content;
+                max-width: fit-content;
+                display: inline-block;
+
+                border-radius: 50%;
+
+                div {
+                    width: 6px;
+                    height: 6px;
+                    border-radius: 50%;
+                    background-color: $clr-red;
+                }
+            }
+        }
+
+        &-green {
+            color: $clr-primary;
+
+            &__circle {
+                background-color: $clr-primary-o;
+
+                div {
+                    background-color: $clr-primary;
+                }
+            }
+        }
+
+    }
+
+    &__btn {
+        padding: 8px;
+        background-color: $clr-white;
+        border: 1px solid $clr-border;
+        border-radius: 8px;
+        height: fit-content;
+        width: fit-content;
+    }
+}
